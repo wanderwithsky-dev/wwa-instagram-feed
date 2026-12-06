@@ -1,20 +1,34 @@
 {
   "username": "wanderwithacademy",
-  "checkedAt": "2026-12-06T00:05:00.070Z",
-  "changedAt": "2026-12-05T04:05:00.599Z",
+  "checkedAt": "2026-12-06T03:05:00.138Z",
+  "changedAt": "2026-12-06T03:05:00.138Z",
   "posts": [
+    {
+      "id": "18135613759693058",
+      "permalink": "https://www.instagram.com/reel/DgkXFC5zL_Y/",
+      "type": "reel",
+      "timestamp": "2026-12-05T13:15:18+0000",
+      "likes": 853,
+      "comments": 27,
+      "color": "184,64,58",
+      "images": {
+        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzNTYxMzc1OTY5MzA1OCIsImgiOiJ3bHJvdHQifQ.jpg?class=originalSmall",
+        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzNTYxMzc1OTY5MzA1OCIsImgiOiJ3bHJvdHQifQ.jpg?class=originalMedium",
+        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzNTYxMzc1OTY5MzA1OCIsImgiOiJ3bHJvdHQifQ.jpg?class=originalLarge"
+      }
+    },
     {
       "id": "17920266525516287",
       "permalink": "https://www.instagram.com/p/DgfJeAmk1na/",
       "type": "carousel",
       "timestamp": "2026-12-03T12:38:30+0000",
-      "likes": 3298,
-      "comments": 47,
+      "likes": 4135,
+      "comments": 63,
       "color": "98,100,98",
       "images": {
-        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzkyMDI2NjUyNTUxNjI4NyIsImgiOiIxdmJrZXc3In0.jpg?class=originalSmall",
-        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzkyMDI2NjUyNTUxNjI4NyIsImgiOiIxdmJrZXc3In0.jpg?class=originalMedium",
-        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzkyMDI2NjUyNTUxNjI4NyIsImgiOiIxdmJrZXc3In0.jpg?class=originalLarge"
+        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzkyMDI2NjUyNTUxNjI4NyIsImgiOiIxeGUycDh6In0.jpg?class=originalSmall",
+        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzkyMDI2NjUyNTUxNjI4NyIsImgiOiIxeGUycDh6In0.jpg?class=originalMedium",
+        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzkyMDI2NjUyNTUxNjI4NyIsImgiOiIxeGUycDh6In0.jpg?class=originalLarge"
       }
     },
     {
@@ -22,13 +36,13 @@
       "permalink": "https://www.instagram.com/reel/DgZ-pdkTrz8/",
       "type": "reel",
       "timestamp": "2026-12-01T12:30:09+0000",
-      "likes": 1452,
+      "likes": 1518,
       "comments": 33,
       "color": "174,76,44",
       "images": {
-        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzODI1MjAxOTU4NzQwNiIsImgiOiIxbHgybWFhIn0.jpg?class=originalSmall",
-        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzODI1MjAxOTU4NzQwNiIsImgiOiIxbHgybWFhIn0.jpg?class=originalMedium",
-        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzODI1MjAxOTU4NzQwNiIsImgiOiIxbHgybWFhIn0.jpg?class=originalLarge"
+        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzODI1MjAxOTU4NzQwNiIsImgiOiJlMmhybXMifQ.jpg?class=originalSmall",
+        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzODI1MjAxOTU4NzQwNiIsImgiOiJlMmhybXMifQ.jpg?class=originalMedium",
+        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODEzODI1MjAxOTU4NzQwNiIsImgiOiJlMmhybXMifQ.jpg?class=originalLarge"
       }
     },
     {
@@ -36,13 +50,13 @@
       "permalink": "https://www.instagram.com/reel/DgU63rOABc_/",
       "type": "reel",
       "timestamp": "2026-11-29T13:22:03+0000",
-      "likes": 3463,
+      "likes": 3549,
       "comments": 44,
       "color": "108,140,172",
       "images": {
-        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAwMjE4NDEyNTgyNjY2NyIsImgiOiJraTNxZTgifQ.jpg?class=originalSmall",
-        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAwMjE4NDEyNTgyNjY2NyIsImgiOiJraTNxZTgifQ.jpg?class=originalMedium",
-        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAwMjE4NDEyNTgyNjY2NyIsImgiOiJraTNxZTgifQ.jpg?class=originalLarge"
+        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAwMjE4NDEyNTgyNjY2NyIsImgiOiIxYnczbGduIn0.jpg?class=originalSmall",
+        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAwMjE4NDEyNTgyNjY2NyIsImgiOiIxYnczbGduIn0.jpg?class=originalMedium",
+        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAwMjE4NDEyNTgyNjY2NyIsImgiOiIxYnczbGduIn0.jpg?class=originalLarge"
       }
     },
     {
@@ -50,13 +64,13 @@
       "permalink": "https://www.instagram.com/p/DgNHXBjk5zA/",
       "type": "carousel",
       "timestamp": "2026-11-26T12:33:45+0000",
-      "likes": 1286,
+      "likes": 1305,
       "comments": 40,
       "color": "180,100,88",
       "images": {
-        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk5OTczMDQzNTA1Mjk0NSIsImgiOiI1b3BjZTkifQ.jpg?class=originalSmall",
-        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk5OTczMDQzNTA1Mjk0NSIsImgiOiI1b3BjZTkifQ.jpg?class=originalMedium",
-        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk5OTczMDQzNTA1Mjk0NSIsImgiOiI1b3BjZTkifQ.jpg?class=originalLarge"
+        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk5OTczMDQzNTA1Mjk0NSIsImgiOiJlMDRscWUifQ.jpg?class=originalSmall",
+        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk5OTczMDQzNTA1Mjk0NSIsImgiOiJlMDRscWUifQ.jpg?class=originalMedium",
+        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk5OTczMDQzNTA1Mjk0NSIsImgiOiJlMDRscWUifQ.jpg?class=originalLarge"
       }
     },
     {
@@ -64,27 +78,13 @@
       "permalink": "https://www.instagram.com/reel/DgH8lknoEoY/",
       "type": "reel",
       "timestamp": "2026-11-24T12:30:12+0000",
-      "likes": 460,
+      "likes": 468,
       "comments": 27,
       "color": "148,84,60",
       "images": {
-        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk2MTQyMzQyMzAxNzE3NyIsImgiOiIxdGQ3ZngyIn0.jpg?class=originalSmall",
-        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk2MTQyMzQyMzAxNzE3NyIsImgiOiIxdGQ3ZngyIn0.jpg?class=originalMedium",
-        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk2MTQyMzQyMzAxNzE3NyIsImgiOiIxdGQ3ZngyIn0.jpg?class=originalLarge"
-      }
-    },
-    {
-      "id": "18017744162977268",
-      "permalink": "https://www.instagram.com/p/DgC8qRRmMSq/",
-      "type": "carousel",
-      "timestamp": "2026-11-22T13:47:51+0000",
-      "likes": 946,
-      "comments": 68,
-      "color": "64,76,104",
-      "images": {
-        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAxNzc0NDE2Mjk3NzI2OCIsImgiOiIxMHpsdHA3In0.jpg?class=originalSmall",
-        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAxNzc0NDE2Mjk3NzI2OCIsImgiOiIxMHpsdHA3In0.jpg?class=originalMedium",
-        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxODAxNzc0NDE2Mjk3NzI2OCIsImgiOiIxMHpsdHA3In0.jpg?class=originalLarge"
+        "small": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk2MTQyMzQyMzAxNzE3NyIsImgiOiIxdDlkemhnIn0.jpg?class=originalSmall",
+        "medium": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk2MTQyMzQyMzAxNzE3NyIsImgiOiIxdDlkemhnIn0.jpg?class=originalMedium",
+        "large": "https://behold.pictures/eyJ1IjoieTJ1ak9mQ05jMVhXaUpIbEFDelZDMTBGNWpnMiIsImYiOiJVYXE5YVhTYUxRZHRvSzlCa2VQTCIsInAiOiIxNzk2MTQyMzQyMzAxNzE3NyIsImgiOiIxdDlkemhnIn0.jpg?class=originalLarge"
       }
     }
   ]
